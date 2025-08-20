@@ -27,7 +27,7 @@ const searchMovies = async (req, res) => {
     movieController.id(req, res, id)
   } catch (error) {
     console.error('Error fetching movie ID:', error.message)
-    res.status(500).send('Failed to retrieve movie ID')
+    res.status(400).send('Failed to retrieve movie ID')
   }
 
   
